@@ -1,0 +1,90 @@
+# ==============================================================================
+# Environment Secrets & Credentials (NEVER COMMIT THESE)
+# ==============================================================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+*.cert
+
+# ==============================================================================
+# Dependencies & Package Managers
+# ==============================================================================
+node_modules/
+jspm_packages/
+.pnp
+.pnp.js
+
+# Yarn TS SDK and cache (uncomment if using Zero-Installs)
+# .yarn/cache
+# .yarn/unplugged
+# .yarn/build-state.yml
+# .yarn/install-state.gz
+.yarn/plugins
+.yarn/releases
+.yarn/sdks
+.yarn/versions
+
+# ==============================================================================
+# Build Outputs & Production Artifacts
+# ==============================================================================
+dist/
+build/
+.next/
+out/
+.nuxt/
+.cache/
+.parcel-cache/
+
+# ==============================================================================
+# Database & ORMs (Prisma, SQLite, etc.)
+# ==============================================================================
+# Ignore SQLite databases if developing locally with them
+*.db
+*.db-journal
+
+# If using Prisma, you usually want to keep schemas but ignore local migrations 
+# if they are environment-specific, though standard migrations *should* be tracked.
+# Uncomment if you want to explicitly ignore local dev DB dumps:
+# *.sql
+
+# ==============================================================================
+# Docker & Containers
+# ==============================================================================
+.dockerignore
+# Avoid ignoring docker-compose.yml files as they define infrastructure,
+# but ignore local data volumes mapped to your host machine:
+**/docker/data/
+**/postgres_data/
+**/redis_data/
+
+# ==============================================================================
+# Logs & System Files
+# ==============================================================================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# ==============================================================================
+# IDEs & Editors
+# ==============================================================================
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
